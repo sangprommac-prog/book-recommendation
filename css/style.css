@@ -1,0 +1,23 @@
+
+
+.background {
+  background-color:#F0EFE9; /* สีครีมแบบคลาสสิก */
+}
+
+.font-color {
+  color: #000000
+}
+
+.BG {
+  background-color:#E0DFD6; /* สีครีมแบบคลาสสิก */
+}
+
+p {font-family: 'Noto Sans Thai', sans-serif
+}
+
+h2,h6,nav {font-family: 'Athiti', sans-serif
+}
+
+[id] {
+  scroll-margin-top: 180px; /* ปรับตาม navbar ของคุณ */
+}
